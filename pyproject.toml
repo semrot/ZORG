@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mega-zorg"
+version = "0.1.0"
+description = "Free-first local YouTube Shorts production workflow"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+youtube = ["google-api-python-client>=2.120.0", "google-auth-oauthlib>=1.2.0"]
+test = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
