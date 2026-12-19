@@ -17,4 +17,5 @@ test = ["pytest>=8.0"]
 pythonpath = ["."]
 
 [tool.setuptools]
+packages = []
 py-modules = ["zorg", "local_swarm"]
