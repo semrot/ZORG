@@ -1,0 +1,14 @@
+{
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_seconds": 30,
+    "background_video": "assets/video/background.mp4",
+    "voiceover": "assets/audio/voiceover.mp3"
+  },
+  "youtube": {
+    "upload_enabled": false,
+    "client_secrets": "client_secret.json"
+  }
+}
