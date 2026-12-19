@@ -59,6 +59,16 @@ def cmd_draft(args):
     path.write_text(f"# {idea['title']}\n\n{script_editor(idea)}\nFact-check notes: {idea.get('fact_check','Add reputable sources before publishing.')}\n", encoding="utf-8")
     print(f"Draft saved: {path}")
 
+def cmd_ai_draft(args):
+    from local_swarm import run_local_swarm
+    idea = get_idea(args.idea_id)
+    result = run_local_swarm(idea, load_json(CONFIG))
+    out = ROOT / "output" / "scripts"
+    out.mkdir(parents=True, exist_ok=True)
+    path = out / f"{safe_id(args.idea_id)}-ai.md"
+    path.write_text(result, encoding="utf-8")
+    print(f"Local AI swarm draft saved: {path}")
+    print("Human fact-check and review are required before production.")
 def cmd_check(_):
     cfg = load_json(CONFIG)
     print("Python:", sys.version.split()[0])
@@ -119,6 +129,7 @@ def main():
         p=sub.add_parser(name); p.set_defaults(run=fn)
     p=sub.add_parser("draft"); p.add_argument("--idea-id",required=True); p.set_defaults(run=cmd_draft)
     p=sub.add_parser("render"); p.add_argument("--idea-id",required=True); p.set_defaults(run=cmd_render)
+    p=sub.add_parser("ai-draft"); p.add_argument("--idea-id",required=True); p.set_defaults(run=cmd_ai_draft)
     p=sub.add_parser("upload"); p.add_argument("--video",required=True); p.add_argument("--idea-id"); p.set_defaults(run=cmd_upload)
     args=parser.parse_args(); result=args.run(args)
     if isinstance(result,int): raise SystemExit(result)
