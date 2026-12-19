@@ -9,6 +9,7 @@ A free-first, local-first workflow for creating original YouTube Shorts.
 - Script drafting and local video assembly using Python and FFmpeg.
 - Optional official YouTube upload, disabled by default and requiring your own Google OAuth consent.
 - A basic test suite and GitHub Actions CI.
+- An optional local AI swarm using Ollama (Planner, Hook Writer, Script Writer, Quality Editor); disabled by default and no paid API required.
 
 The starter does **not** call paid AI APIs, run cloud agents, or guarantee views or revenue. "Swarm" currently means separate workflow roles implemented locally. A local model adapter can be added later without adding API fees.
 
@@ -24,6 +25,8 @@ python zorg.py plan
 python zorg.py draft --idea-id zorg-001
 python -m pytest
 ```
+
+For the optional local AI swarm, install and run Ollama, download a model in Ollama, set local_ai.enabled to true in config.json, then run python zorg.py ai-draft --idea-id zorg-001. This runs locally; model downloads require disk space and local compute.
 
 To render a test video, place footage you own or are licensed to use at `assets/video/background.mp4` and narration at `assets/audio/voiceover.mp3`, then run:
 
