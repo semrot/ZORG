@@ -1,0 +1,26 @@
+[
+  {
+    "id": "zorg-001",
+    "title": "Your brain fills in what your eyes miss",
+    "hook": "Your eyes have a blind spot—and your brain hides it from you.",
+    "body": "There is a tiny place on each retina where the optic nerve exits, so it cannot detect light. You normally do not notice the gap because your brain uses nearby visual information to fill it in.",
+    "fact_check": "Verify with a reputable vision-science or university source before publishing.",
+    "status": "idea"
+  },
+  {
+    "id": "zorg-002",
+    "title": "A day on Venus is longer than its year",
+    "hook": "On Venus, one day is longer than one year.",
+    "body": "Venus rotates very slowly on its axis. It takes longer to complete one rotation than it takes to orbit the Sun. Rotation is a planet's day; orbit is its year.",
+    "fact_check": "Verify the current values with NASA's Venus fact sheet.",
+    "status": "idea"
+  },
+  {
+    "id": "zorg-003",
+    "title": "Octopuses have three hearts",
+    "hook": "An octopus has three hearts—and swimming changes how two of them work.",
+    "body": "Two hearts move blood through the gills, while a third circulates it around the body. The details are unusual, so explain them carefully and verify with a marine biology source.",
+    "fact_check": "Verify with a reputable marine biology source.",
+    "status": "idea"
+  }
+]
